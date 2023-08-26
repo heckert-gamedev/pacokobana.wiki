@@ -19,3 +19,16 @@ Collection of asset packs used or under consideration to be used.
 
 * https://assetstore.unity.com/packages/2d/environments/environment-sprite-pack-topdown-tileset-120959 (€6.24)
 
+
+
+# Fonts
+
+From dafont.com:
+
+* https://www.dafont.com/super-dream.font
+  * Note of the author:
+  > Free for personal use & commercial use.
+  > First seen on DaFont: August 17, 2023
+* https://www.dafont.com/crackman.font
+  * listed with OFL
+
